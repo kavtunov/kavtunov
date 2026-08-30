@@ -14,7 +14,7 @@ Frontend Developer
 - CSS
 - JavaScript
 - TypeScript
-- React
+- JSON
 - Kotlin
 - Swift
 - Git

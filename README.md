@@ -17,6 +17,9 @@ Frontend Developer
 - JSON
 - Kotlin
 - Swift
+- Python
+- SQLite
+- MySQL
 - Git
 - GitHub
 

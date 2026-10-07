@@ -1,12 +1,14 @@
 # 👋 Hi, I'm Alexander
 
-Frontend Developer
+Fullstack Developer
 
 ## 🚀 About Me
 
-- 🌱 Learning React
-- 💻 Creating modern websites
-- ⚽️ Actively playing sports 
+- 💻 Creating modern websites and applications
+- 🛠 Exploring backend services and distributed systems with Go & Python
+- 📱 Building smooth client experiences across Web, iOS (Swift), and Android (Kotlin)
+- 🎯 Passionate about clean architecture, performance, and developer tooling
+- 📫 Looking to collaborate on open-source projects and interesting engineering challenges
 
 ## 🛠 Tech Stack
 
@@ -20,6 +22,9 @@ Frontend Developer
 - Python
 - SQLite
 - MySQL
+- GO
+- Bash
+- Shell
 - Git
 - GitHub
 
@@ -27,3 +32,4 @@ Frontend Developer
 ## 📫 Contacts
 
 Email: sashakavtunov@gmail.com
+TG: @Licurmi

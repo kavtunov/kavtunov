@@ -25,6 +25,7 @@ Fullstack Developer
 - GO
 - Bash
 - Shell
+- Lua
 - Git
 - GitHub
 

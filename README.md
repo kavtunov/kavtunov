@@ -4,7 +4,7 @@ Fullstack Developer
 
 ## 🚀 About Me
 
-- 💻 Creating modern websites and applications
+- 💻 Creating modern websites, applications, programs and mods
 - 🛠 Exploring backend services and distributed systems with Go & Python
 - 📱 Building smooth client experiences across Web, iOS (Swift), and Android (Kotlin)
 - 🎯 Passionate about clean architecture, performance, and developer tooling

@@ -23,6 +23,9 @@ Fullstack Developer
 - SQLite
 - MySQL
 - GO
+- VUE
+- Rust
+- C++
 - Bash
 - Shell
 - Lua
